@@ -12,6 +12,6 @@ class Solution:
                 return large
             # Discard largest number with no -k partner
             else:
-                arr.discard(max(arr))
+                arr.discard(large))
         # No k and -k found
         return -1
