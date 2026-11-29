@@ -3,11 +3,6 @@ class Solution:
         # Convert to set to eliminate duplicates
          set_1 = set(nums1)
          set_2 = set(nums2)
-         # Find intersection
-         inter = set_1 & set_2
-         # Discard intersection from set
-         set_1.discard(inter) 
-         set_2.discard(inter)
         # Find distinct elements of the other set
          list_1 = list(set_1 - set_2)
          list_2 = list(set_2 - set_1)
