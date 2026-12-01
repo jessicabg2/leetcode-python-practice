@@ -22,5 +22,4 @@ class Solution:
             elif i != good:
                 return False
         # Return True if all character frequencies are equal
-        else:
-             return True
+        return True
