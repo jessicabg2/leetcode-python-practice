@@ -1,7 +1,7 @@
 class Solution:
     def intersect(self, nums1: list[int], nums2: list[int]) -> list[int]:
 
-        # Creat hash map to storage frequencies
+        # Create a hash map to store frequencies
         freq1, freq2 =  Counter(nums1), Counter(nums2)
         # Initialize list 
         output = []
