@@ -4,7 +4,7 @@ class Solution:
         allowed_s = set(allowed)
         # Initialize variable for the result
         res = 0
-        # Iterate through each characters of each word
+        # Iterate through each character of each word
         for w in words:
             # Create local variable to check consistency
             consistent = True
@@ -13,7 +13,7 @@ class Solution:
                 if c not in allowed_s:
                     consistent = False
                     break
-            # If word is consistent add number of consistent strings to res        
+            # If word is consistent, add the number of consistent strings to res        
             if consistent == True:
                 res += 1
         # Return result
