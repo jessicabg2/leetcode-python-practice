@@ -10,11 +10,11 @@ class Solution:
         # Lengths should be equal
         if len(pattern) != len(s1):
             return False
-        # Iterate pattern lenght number of times
+        # Iterate pattern length number of times
         for i in range(len(pattern)):
-            # Create variable for the positions of th char in pattern and word in s
+            # Create variable for the positions of the char in pattern and word in s
             c, w = pattern[i], s1[i]
-            # If the value is aleady assigned and the new value is different from the previous one, then, it is not a word pattern
+            # If the value is already assigned and the new value is different from the previous one, then it is not a word pattern
             if ((c in pd and pd[c] != w) or (w in sd and sd[w] != c)):
                 return False
             # Create bijection
