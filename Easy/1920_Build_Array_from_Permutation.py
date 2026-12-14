@@ -1,6 +1,6 @@
 class Solution:
     def buildArray(self, nums: list[int]) -> list[int]:
-        # Create an emoty array
+        # Create an empty array
         ans = []
         # Iterate through nums length 
         for i in range(len(nums)):
