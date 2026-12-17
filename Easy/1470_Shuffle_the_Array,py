@@ -1,0 +1,14 @@
+class Solution:
+    def shuffle(self, nums: List[int], n: int) -> List[int]:
+        
+        # Divide list according to n length
+        x = nums[0:n]
+        y = nums[n:]
+        # Create an empty list
+        output = []
+
+        # Iterate through the range of n
+        for i in range(n):
+            # Append x, y in the output for each iteration
+            output.extend([x[i],y[i]])
+        return output
