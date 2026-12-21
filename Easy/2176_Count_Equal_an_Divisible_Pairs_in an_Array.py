@@ -3,12 +3,14 @@ class Solution:
         
         # Initialize a counter
         count = 0
+        n = len(nums)
         # Iterate through the list
-        for i, num in enumerate(nums):
-            # Iterate through the list again
-            for j, num2 in enumerate(nums):
-                # Establish conditions to not repeat pairs already compared, find which ones are equal and divisible
-                if i < j and num == num2 and (i*j) % k == 0:
+        for i in range(n):
+            # Compare the current element with all following elements.
+            for j in range(i+1, n):
+                # Check if the values are equal and the product
+                # of their indices is divisible by k.
+                if nums[i] == nums[j] and (i*j) % k == 0:
                     # Increment counter
                     count += 1
         # Return total divisible pairs
